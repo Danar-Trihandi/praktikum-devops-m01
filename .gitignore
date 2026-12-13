@@ -8,3 +8,7 @@ ringkasan-log.txt
 .env
 src/app.py.bak
 laporan-test.xml
+htmlcov/
+.coverage
+coverage.xml
+laporan-integrasi.xml
